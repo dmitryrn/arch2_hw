@@ -1,0 +1,6 @@
+venv/
+.venv_user/
+scalene-profile.html
+scalene-profile.json
+memray*
+
